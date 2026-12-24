@@ -43,10 +43,7 @@ Browse films and shows, keep a watchlist, and get picks that tell you why they w
 
 ## Tools I use
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Ccpp%2Cjava%2Creact%2Cnextjs%2Cnodejs%2Cnestjs%2Cexpress%2Cpytorch%2Csklearn%2Cpostgres%2Cmongodb%2Cmysql%2Cdocker%2Cgithubactions%2Cfigma&theme=dark&perline=9">
-  <img src="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Ccpp%2Cjava%2Creact%2Cnextjs%2Cnodejs%2Cnestjs%2Cexpress%2Cpytorch%2Csklearn%2Cpostgres%2Cmongodb%2Cmysql%2Cdocker%2Cgithubactions%2Cfigma&theme=light&perline=9" alt="Python, TypeScript, JavaScript, C++, Java, React, Next.js, Node.js, NestJS, Express, PyTorch, scikit-learn, PostgreSQL, MongoDB, MySQL, Docker, GitHub Actions and Figma">
-</picture>
+<img src="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Ccpp%2Cjava%2Creact%2Cnextjs%2Cnodejs%2Cnestjs%2Cexpress%2Cpytorch%2Csklearn%2Cpostgres%2Cmongodb%2Cmysql%2Cdocker%2Cgithubactions%2Cfigma&theme=dark&perline=9" alt="Python, TypeScript, JavaScript, C++, Java, React, Next.js, Node.js, NestJS, Express, PyTorch, scikit-learn, PostgreSQL, MongoDB, MySQL, Docker, GitHub Actions and Figma">
 
 ## Let's build something
 
