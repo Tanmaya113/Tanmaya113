@@ -1,27 +1,53 @@
-# 💫 About Me:
-👋 Introduction<br><br>Hi! I’m Tanmaya Raghuwanshi, an engineering student passionate about Machine Learning, AI, and Web Development. I enjoy turning ideas into projects and learning by building real-world solutions.<br><br>👨‍💻 About Me :<br><br>🔭 I’m currently working on<br>Machine Learning lab projects, web development projects, and improving my problem-solving skills.<br><br>🤝 I’m looking to collaborate on<br>Beginner–intermediate ML projects, data analysis tasks, and web-based applications.<br><br>🧠 I’m looking for help with<br>Advanced Machine Learning concepts, model optimization, and real-world project design.<br><br>🌱 I’m currently learning<br>Machine Learning algorithms and Data Structures & Algorithms.<br><br>💬 Ask me about<br>Python, Machine Learning basics, ML lab experiments, HTML/CSS/JS, and student projects.<br><br>⚡ Fun fact<br>I learn best by building projects late at night and breaking things until they work 😄
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/header-narrow-dark.svg">
+  <source media="(max-width: 600px)" srcset="./assets/header-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-wide-dark.svg">
+  <img src="./assets/header-wide-light.svg" width="880" alt="Tanmaya Raghuwanshi. IT student building software that checks facts (true: see Evident) and picks films (true: see MovieSphere). It always works first time (false: I break it until it does).">
+</picture>
 
+I'm a B.Tech Information Technology student at Manipal University Jaipur (2023–2027), specializing in machine learning. I like taking an idea all the way to something people can open and use, usually late at night.
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/not.tanmay_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/tanmayaraghuwanshi) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:tanmayaraghuwanshi@gmail.com) 
+**[LinkedIn](https://linkedin.com/in/tanmayaraghuwanshi)** · **[Email](mailto:tanmayaraghuwanshi@gmail.com)** · **[Instagram](https://instagram.com/not.tanmay_)**
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white) ![Lua](https://img.shields.io/badge/lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Tanmaya113&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Tanmaya113&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Tanmaya113&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+## Featured projects
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Tanmaya113&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+### [Evident](https://github.com/Tanmaya113/Evident)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+Finds the factual claims in debates, podcasts, videos and text, then checks each one against Wikipedia. Every claim gets one of six verdicts, with an explanation and a link to the source. It can also listen through your microphone and check claims as they are made.
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Tanmaya113&limit=5&theme=neon&combine_all_yearly_contributions=true)
+`Next.js` `NestJS` `TypeScript` `PostgreSQL` `Prisma` `Docker`
 
----
-[![](https://visitcount.itsvg.in/api?id=Tanmaya113&icon=0&color=0)](https://visitcount.itsvg.in)
+### [MovieSphere](https://github.com/Tanmaya113/MovieSphere)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+Browse films and shows, keep a watchlist, and get picks that tell you why they were chosen. I trained the recommender on MovieLens ratings, and it covers 2,803 films.
+
+`Node.js` `Express` `MongoDB` `JavaScript` `Python`
+
+**[Try it live](https://moviesphere-kv6m.onrender.com/)** (the first load can take up to a minute)
+
+<a href="https://moviesphere-kv6m.onrender.com/"><img src="https://raw.githubusercontent.com/Tanmaya113/MovieSphere/main/docs/home.jpg" width="640" alt="MovieSphere home page showing a trending film"></a>
+
+## More work
+
+| Project | What it does |
+|---|---|
+| [Freight rate prediction](https://github.com/Tanmaya113/Test-results-ENA/tree/main/Ml_assesment) | Predicts freight prices with LightGBM, XGBoost and ExtraTrees combined. 2.97% average error on two held-out months. |
+| [Auralysis](https://github.com/Tanmaya113/Auralysis) | An early PyTorch experiment in telling AI-generated music from human music. Next step: a larger, balanced dataset. |
+| [MovieMind](https://github.com/Tanmaya113/MovieMind) | Compares five models, from KNN to SVM, at predicting movie ratings. Has a small web app to try them. |
+| [NetSnoop](https://github.com/Tanmaya113/NetSnoop) | A command-line packet sniffer in Python that logs traffic and counts it by protocol. |
+
+## Experience
+
+- **AI and Full Stack Development Intern**, CaveBeats Technologies (Dec 2025 – Jan 2026)
+- **Web Developer and Technical Assistant**, Devsamagri, remote (Jun – Aug 2025)
+
+## Tools I use
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,ts,js,cpp,java,react,nextjs,nodejs,nestjs,express,pytorch,sklearn,postgres,mongodb,mysql,docker,githubactions,figma&theme=dark&perline=9">
+  <img src="https://skillicons.dev/icons?i=py,ts,js,cpp,java,react,nextjs,nodejs,nestjs,express,pytorch,sklearn,postgres,mongodb,mysql,docker,githubactions,figma&theme=light&perline=9" alt="Python, TypeScript, JavaScript, C++, Java, React, Next.js, Node.js, NestJS, Express, PyTorch, scikit-learn, PostgreSQL, MongoDB, MySQL, Docker, GitHub Actions and Figma">
+</picture>
+
+## Let's build something
+
+I'm learning more machine learning and data structures, and I'd like to team up on ML projects, data analysis and web apps. If you know model optimization well, I'd love to learn from you. [Send me an email](mailto:tanmayaraghuwanshi@gmail.com).
