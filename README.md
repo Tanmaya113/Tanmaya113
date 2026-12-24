@@ -23,9 +23,9 @@ Browse films and shows, keep a watchlist, and get picks that tell you why they w
 
 `Node.js` `Express` `MongoDB` `JavaScript` `Python`
 
-**[Try it live](https://moviesphere-kv6m.onrender.com/)** (the first load can take up to a minute)
+**[Try it live](https://moviesphere-5o8k.onrender.com/)** (the first load can take up to a minute)
 
-<a href="https://moviesphere-kv6m.onrender.com/"><img src="https://raw.githubusercontent.com/Tanmaya113/MovieSphere/main/docs/home.jpg" width="640" alt="MovieSphere home page showing a trending film"></a>
+<a href="https://moviesphere-5o8k.onrender.com/"><img src="https://raw.githubusercontent.com/Tanmaya113/MovieSphere/main/docs/home.jpg" width="640" alt="MovieSphere home page showing a trending film"></a>
 
 ## More work
 
